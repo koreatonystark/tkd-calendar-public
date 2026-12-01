@@ -1119,11 +1119,25 @@
       "status": "pending",
       "title": "ATA Gateway Championships 2027 - A Regional",
       "year": 2027
+    },
+    {
+      "affiliation_claim": "AAU",
+      "discovered_by": [
+        "tourneyreg_discovery"
+      ],
+      "id": "candidate_8c53023522eb8dfc23",
+      "location": "",
+      "source_url": "https://www.tourneyreg.net/",
+      "start_date": "2027-04-17",
+      "state": "",
+      "status": "pending",
+      "title": "AAU TAEKWONDO OKLAHOMA \"RED RIVER\" NATIONAL QUALIFIER",
+      "year": 2027
     }
   ],
   "counts": {
-    "pending": 80,
-    "total": 80
+    "pending": 81,
+    "total": 81
   },
   "notice": "DISCOVERY ONLY: not verified, graded or included in ICS.",
   "schema_version": 1
