@@ -6,7 +6,7 @@
     "CA": 7,
     "CO": 2,
     "FL": 4,
-    "GA": 2,
+    "GA": 3,
     "ID": 1,
     "IN": 5,
     "KS": 2,
@@ -84,7 +84,7 @@
   "nationwide_complete": false,
   "next_steps": "Review candidate sanction/ranking/eligibility; add AAU district and regional published feeds and state organizer sources; maintain manual intake for poster-only events.",
   "observed_sab_competitions": 143,
-  "review_candidates": 81,
+  "review_candidates": 82,
   "sources_configured": 18,
   "states_with_no_confirmed_record": [
     "AL",

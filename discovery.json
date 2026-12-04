@@ -925,7 +925,7 @@
       "year": 2026
     },
     {
-      "affiliation_claim": "not verified",
+      "affiliation_claim": "AAU",
       "discovered_by": [
         "tourneyreg_discovery"
       ],
@@ -1133,11 +1133,25 @@
       "status": "pending",
       "title": "AAU TAEKWONDO OKLAHOMA \"RED RIVER\" NATIONAL QUALIFIER",
       "year": 2027
+    },
+    {
+      "affiliation_claim": "ATA event listing; ATA internal B Regional",
+      "discovered_by": [
+        "ata_signup_discovery"
+      ],
+      "id": "candidate_60e6dac0db562152b0",
+      "location": "Valdosta , GA",
+      "source_url": "https://www.ataezsignup.com/tournaments/all/",
+      "start_date": "2027-03-06",
+      "state": "GA",
+      "status": "pending",
+      "title": "PMA presents the battle on the border - B Regional",
+      "year": 2027
     }
   ],
   "counts": {
-    "pending": 81,
-    "total": 81
+    "pending": 82,
+    "total": 82
   },
   "notice": "DISCOVERY ONLY: not verified, graded or included in ICS.",
   "schema_version": 1
