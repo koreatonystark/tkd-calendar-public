@@ -127,7 +127,7 @@
       "year": 2026
     },
     {
-      "affiliation_claim": "AAU",
+      "affiliation_claim": "not verified",
       "discovered_by": [
         "tourneyreg_discovery"
       ],
@@ -1147,11 +1147,25 @@
       "status": "pending",
       "title": "PMA presents the battle on the border - B Regional",
       "year": 2027
+    },
+    {
+      "affiliation_claim": "Listed in AAU official 2026-2027 licensed directory; AAU Region 2; reported March 13 (year to confirm)",
+      "discovered_by": [
+        "aau_licensed_directory"
+      ],
+      "id": "candidate_58c47690bacb014b4d",
+      "location": "",
+      "source_url": "https://aausports.org/taekwondo/2024-25-season-licensed-events",
+      "start_date": "",
+      "state": "",
+      "status": "pending",
+      "title": "AAU Taekwondo North Carolina District Championships",
+      "year": 2027
     }
   ],
   "counts": {
-    "pending": 82,
-    "total": 82
+    "pending": 83,
+    "total": 83
   },
   "notice": "DISCOVERY ONLY: not verified, graded or included in ICS.",
   "schema_version": 1
