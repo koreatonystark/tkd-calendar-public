@@ -127,7 +127,7 @@
       "year": 2026
     },
     {
-      "affiliation_claim": "not verified",
+      "affiliation_claim": "AAU",
       "discovered_by": [
         "tourneyreg_discovery"
       ],
@@ -1161,11 +1161,25 @@
       "status": "pending",
       "title": "AAU Taekwondo North Carolina District Championships",
       "year": 2027
+    },
+    {
+      "affiliation_claim": "wt",
+      "discovered_by": [
+        "tourneyreg_discovery"
+      ],
+      "id": "candidate_c52ec0649fe9bf43ff",
+      "location": "",
+      "source_url": "https://www.tourneyreg.net/",
+      "start_date": "2027-02-27",
+      "state": "",
+      "status": "pending",
+      "title": "Florida Cup 2027",
+      "year": 2027
     }
   ],
   "counts": {
-    "pending": 83,
-    "total": 83
+    "pending": 84,
+    "total": 84
   },
   "notice": "DISCOVERY ONLY: not verified, graded or included in ICS.",
   "schema_version": 1
