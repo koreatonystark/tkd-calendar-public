@@ -43,8 +43,8 @@
     "total": 84
   },
   "run": {
-    "candidates_found": 1,
-    "candidates_updated": 1,
+    "candidates_found": 0,
+    "candidates_updated": 0,
     "errors": 0,
     "metadata": {
       "changed": 0,
@@ -56,8 +56,8 @@
     },
     "new_events": 0,
     "not_modified": 1,
-    "parsed": 1,
-    "skipped": 3,
+    "parsed": 0,
+    "skipped": 16,
     "updated_events": 0
   },
   "sources": {
@@ -80,15 +80,15 @@
     "aau_licensed_directory": {
       "cadence_days": 2,
       "etag": "",
-      "last_checked": "2026-12-10T03:20:58Z",
+      "last_checked": "2026-12-12T05:58:11Z",
       "last_http_status": 200,
       "last_modified": "",
       "last_semantic_change": "2026-12-10T03:20:58Z",
-      "last_success": "2026-12-10T03:20:58Z",
-      "message": "Parsed updated source",
+      "last_success": "2026-12-12T05:58:11Z",
+      "message": "Page changed, event data identical",
       "mode": "discovery",
       "name": "AAU official licensed competitions across Regions 1-15",
-      "page_sha256": "bf3b5e2c96a8c2b712a06ed8dd72261f76d76417e11e9a9b31ddb29989c4ad0f",
+      "page_sha256": "a9891eab91ab7f2d67d981d7156b07670f988860db41d3252a7b031835d844cb",
       "records": 6,
       "status": "ok",
       "url": "https://aausports.org/taekwondo/2024-25-season-licensed-events"
@@ -123,11 +123,11 @@
     "ata_signup_discovery": {
       "cadence_days": 2,
       "etag": "",
-      "last_checked": "2026-12-10T03:20:58Z",
+      "last_checked": "2026-12-12T05:58:11Z",
       "last_http_status": 200,
       "last_modified": "",
       "last_semantic_change": "2026-12-08T02:19:24Z",
-      "last_success": "2026-12-10T03:20:58Z",
+      "last_success": "2026-12-12T05:58:11Z",
       "message": "Content hash unchanged; parser skipped.",
       "mode": "discovery",
       "name": "ATA EZ Signup - nationwide ATA regionals and nationals",
@@ -320,5 +320,5 @@
       "url": "https://worldscusa.com/"
     }
   },
-  "updated_at": "2026-12-11T05:59:07Z"
+  "updated_at": "2026-12-12T05:58:12Z"
 }
