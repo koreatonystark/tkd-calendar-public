@@ -1450,4 +1450,28 @@ URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_ffcc86e
  5936323c0d7.html
 X-TKD-DETAIL-PATH:events/evt_ffcc86e5936323c0d7.html
 END:VEVENT
+BEGIN:VEVENT
+UID:evt_6d513f4b09b0196304@tkd-calendar.local
+DTSTAMP:20261102T022102Z
+LAST-MODIFIED:20261102T022102Z
+SEQUENCE:2
+DTSTART;VALUE=DATE:20260911
+DTEND;VALUE=DATE:20260914
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TKD-EDITORIAL-GRADE:A
+SUMMARY:[TKD A] 2026 U.S. TAEKWONDO SEASON FINAL
+X-TKD-CALENDAR-BUCKET:A
+LOCATION:Little Rock\, AR\, United States
+DESCRIPTION:Status: Official event date confirmed\nTKD Hub importance: A (e
+ ditorial\, not federation grade)\nOrganizer: USA Taekwondo\nAffiliation: U
+ SA Taekwondo\nIdentity/entry: USATKD 회원 등록\; 벨트 옐로 이상\
+ , 성인 SafeSport\nVenue: City/state only\; exact address unconfirmed\nFU
+ LL DETAILS / ENTRY / EVIDENCE: https://koreatonystark.github.io/tkd-calend
+ ar-public/events/evt_6d513f4b09b0196304.html\nConfirm official entry rules
+  before booking travel.
+URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_6d513f4
+ b09b0196304.html
+X-TKD-DETAIL-PATH:events/evt_6d513f4b09b0196304.html
+END:VEVENT
 END:VCALENDAR
