@@ -54,6 +54,30 @@ URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_e7d2c94
 X-TKD-DETAIL-PATH:events/evt_e7d2c94095d74f1041.html
 END:VEVENT
 BEGIN:VEVENT
+UID:evt_1516d92d0a4b237327@tkd-calendar.local
+DTSTAMP:20261215T101018Z
+LAST-MODIFIED:20261215T101018Z
+SEQUENCE:0
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+X-TKD-EDITORIAL-GRADE:A
+SUMMARY:[TKD A] 2027 FLORIDA STATE CHAMPIONSHIP
+X-TKD-CALENDAR-BUCKET:A
+LOCATION:Sarasota\, FL\, United States
+DESCRIPTION:Status: Official event date confirmed\nTKD Hub importance: A (e
+ ditorial\, not federation grade)\nOrganizer: USATKD\nAffiliation: USATKD\n
+ Identity/entry: USATKD 회원 등록\; 벨트 옐로 이상\, 성인 SafeS
+ port\nVenue: City/state only\; exact address unconfirmed\nFULL DETAILS / E
+ NTRY / EVIDENCE: https://koreatonystark.github.io/tkd-calendar-public/even
+ ts/evt_1516d92d0a4b237327.html\nConfirm official entry rules before bookin
+ g travel.
+URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_1516d92
+ d0a4b237327.html
+X-TKD-DETAIL-PATH:events/evt_1516d92d0a4b237327.html
+END:VEVENT
+BEGIN:VEVENT
 UID:evt_add62b5dd9e92cb6a5@tkd-calendar.local
 DTSTAMP:20261031T180000Z
 LAST-MODIFIED:20261031T180000Z

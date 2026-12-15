@@ -806,7 +806,7 @@
       "id": "candidate_6227fe5bbcd0b7b572",
       "location": "Watsonville High School · 250 E. Beach St, Watsonville, CA 95076",
       "source_url": "https://worldscusa.com/",
-      "start_date": "2027-03-13",
+      "start_date": "2027-03-06",
       "state": "CA",
       "status": "pending",
       "title": "33rd Annual Santa Cruz Open Tae Kwon Do Championship",
@@ -1175,11 +1175,25 @@
       "status": "pending",
       "title": "Florida Cup 2027",
       "year": 2027
+    },
+    {
+      "affiliation_claim": "Organizer listing; sanction unverified",
+      "discovered_by": [
+        "worldsc_discovery"
+      ],
+      "id": "candidate_3a8d3f729c74b71b72",
+      "location": "",
+      "source_url": "https://worldscusa.com/",
+      "start_date": "2027-09-18",
+      "state": "",
+      "status": "pending",
+      "title": "Bay Area Open Taekwondo Championship",
+      "year": 2027
     }
   ],
   "counts": {
-    "pending": 84,
-    "total": 84
+    "pending": 85,
+    "total": 85
   },
   "notice": "DISCOVERY ONLY: not verified, graded or included in ICS.",
   "schema_version": 1

@@ -1,9 +1,9 @@
 {
-  "as_of": "2026-12-13",
+  "as_of": "2026-12-15",
   "configured_automated_sources": 18,
   "confirmed_upcoming_by_state": {
     "AZ": 2,
-    "FL": 1,
+    "FL": 2,
     "GA": 1,
     "IL": 1,
     "IN": 1,
@@ -31,31 +31,31 @@
   "initial_source_endpoints": 39,
   "integrity_errors": [],
   "missing_metadata_upcoming": {
-    "age_eligibility": 52,
-    "belt_eligibility": 52,
-    "national_championship_pathway": 55,
-    "national_team_pathway": 51,
-    "organizer": 21,
-    "prior_participants": 55,
-    "ranking_applies": 38,
-    "ranking_points": 57,
-    "registration_deadline": 46,
-    "rules_url": 37,
+    "age_eligibility": 53,
+    "belt_eligibility": 53,
+    "national_championship_pathway": 56,
+    "national_team_pathway": 52,
+    "organizer": 22,
+    "prior_participants": 56,
+    "ranking_applies": 39,
+    "ranking_points": 58,
+    "registration_deadline": 47,
+    "rules_url": 38,
     "sanctioning_body": 22,
-    "venue_address": 38
+    "venue_address": 39
   },
   "nationwide_all_events_confirmed": false,
   "online_scraping_verified_in_this_build": false,
-  "sab_confirmed_upcoming": 30,
+  "sab_confirmed_upcoming": 31,
   "sab_past_archive": 86,
   "sab_predicted_upcoming": 21,
-  "sab_total_including_history": 143,
+  "sab_total_including_history": 144,
   "sab_unknown_day_upcoming": 6,
-  "sab_upcoming_including_tbd": 57,
+  "sab_upcoming_including_tbd": 58,
   "snapshot_checked_on": "2026-10-31",
-  "total_master_events": 151,
+  "total_master_events": 152,
   "upcoming_by_grade": {
-    "A": 21,
+    "A": 22,
     "B": 17,
     "S": 19
   },
@@ -67,7 +67,7 @@
     "KUKKIWON": 1,
     "NY Open": 1,
     "TA": 1,
-    "USATKD": 15,
+    "USATKD": 16,
     "WT": 3
   }
 }

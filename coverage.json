@@ -35,7 +35,7 @@
     "national_team_pathway": 6,
     "prior_participants": 2,
     "registration_deadline": 20,
-    "sanctioning_body": 115,
+    "sanctioning_body": 116,
     "venue_address": 30
   },
   "discovery_sources": 8,
@@ -46,7 +46,7 @@
     "CA": 6,
     "CO": 1,
     "CT": 1,
-    "FL": 6,
+    "FL": 7,
     "GA": 4,
     "HI": 1,
     "IA": 3,
@@ -83,8 +83,8 @@
   },
   "nationwide_complete": false,
   "next_steps": "Review candidate sanction/ranking/eligibility; add AAU district and regional published feeds and state organizer sources; maintain manual intake for poster-only events.",
-  "observed_sab_competitions": 143,
-  "review_candidates": 84,
+  "observed_sab_competitions": 144,
+  "review_candidates": 85,
   "sources_configured": 18,
   "states_with_no_confirmed_record": [
     "AL",
