@@ -43,21 +43,21 @@
     "total": 85
   },
   "run": {
-    "candidates_found": 1,
-    "candidates_updated": 1,
+    "candidates_found": 0,
+    "candidates_updated": 0,
     "errors": 0,
     "metadata": {
-      "changed": 18,
-      "checked": 19,
+      "changed": 0,
+      "checked": 0,
       "failed": 0,
       "pending_review": 39,
-      "skipped": 13,
-      "unchanged": 1
+      "skipped": 32,
+      "unchanged": 0
     },
-    "new_events": 1,
-    "not_modified": 2,
-    "parsed": 3,
-    "skipped": 2,
+    "new_events": 0,
+    "not_modified": 0,
+    "parsed": 0,
+    "skipped": 18,
     "updated_events": 0
   },
   "sources": {
@@ -320,5 +320,5 @@
       "url": "https://worldscusa.com/"
     }
   },
-  "updated_at": "2026-12-15T10:10:37Z"
+  "updated_at": "2026-12-16T06:00:10Z"
 }
