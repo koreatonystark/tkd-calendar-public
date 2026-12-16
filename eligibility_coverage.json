@@ -1,8 +1,8 @@
 {
-  "awaiting_event_year_verification": 70,
-  "s_a_events": 70,
+  "awaiting_event_year_verification": 71,
+  "s_a_events": 71,
   "source_rules": 10,
-  "with_verified_reference": 65,
+  "with_verified_reference": 66,
   "without_verified_reference": [
     {
       "id": "evt_dda11f6d04e8cda564",

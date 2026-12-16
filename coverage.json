@@ -35,7 +35,7 @@
     "national_team_pathway": 6,
     "prior_participants": 2,
     "registration_deadline": 20,
-    "sanctioning_body": 116,
+    "sanctioning_body": 117,
     "venue_address": 30
   },
   "discovery_sources": 8,
@@ -56,7 +56,7 @@
     "KY": 2,
     "MD": 2,
     "MI": 1,
-    "MN": 1,
+    "MN": 2,
     "MO": 5,
     "MT": 1,
     "NC": 5,
@@ -83,7 +83,7 @@
   },
   "nationwide_complete": false,
   "next_steps": "Review candidate sanction/ranking/eligibility; add AAU district and regional published feeds and state organizer sources; maintain manual intake for poster-only events.",
-  "observed_sab_competitions": 144,
+  "observed_sab_competitions": 145,
   "review_candidates": 85,
   "sources_configured": 18,
   "states_with_no_confirmed_record": [
