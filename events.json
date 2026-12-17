@@ -39,8 +39,8 @@
     "observed_states": 39
   },
   "discovery": {
-    "pending": 85,
-    "total": 85
+    "pending": 87,
+    "total": 87
   },
   "events": [
     {
@@ -17250,16 +17250,16 @@
     "aau_licensed_directory": {
       "cadence_days": 2,
       "etag": "",
-      "last_checked": "2026-12-15T10:10:18Z",
+      "last_checked": "2026-12-17T17:57:45Z",
       "last_http_status": 200,
       "last_modified": "",
-      "last_semantic_change": "2026-12-10T03:20:58Z",
-      "last_success": "2026-12-15T10:10:18Z",
-      "message": "Page changed, event data identical",
+      "last_semantic_change": "2026-12-17T17:57:45Z",
+      "last_success": "2026-12-17T17:57:45Z",
+      "message": "Parsed updated source",
       "mode": "discovery",
       "name": "AAU official licensed competitions across Regions 1-15",
-      "page_sha256": "cf771abb1181ca1eb4b3bd8573f8a0bba714b52c390853a95ca47a3365e7d9dd",
-      "records": 6,
+      "page_sha256": "d93ed7df1bb769e76038ab036c9cabefa73ffa5bfd15df670ab76a69d7deac30",
+      "records": 7,
       "status": "ok",
       "url": "https://aausports.org/taekwondo/2024-25-season-licensed-events"
     },
@@ -17293,16 +17293,16 @@
     "ata_signup_discovery": {
       "cadence_days": 2,
       "etag": "",
-      "last_checked": "2026-12-15T10:10:18Z",
+      "last_checked": "2026-12-17T17:57:45Z",
       "last_http_status": 200,
       "last_modified": "",
-      "last_semantic_change": "2026-12-08T02:19:24Z",
-      "last_success": "2026-12-15T10:10:18Z",
-      "message": "Page changed, event data identical",
+      "last_semantic_change": "2026-12-17T17:57:45Z",
+      "last_success": "2026-12-17T17:57:45Z",
+      "message": "Parsed updated source",
       "mode": "discovery",
       "name": "ATA EZ Signup - nationwide ATA regionals and nationals",
-      "page_sha256": "98eb25e2800732d40ee2de8cc1fc82366880931227825ef2295297c7acbf32e0",
-      "records": 37,
+      "page_sha256": "1fe03d2ddc5a66d9e6c6a70fbd4c05081b249bdec68279d927ff102bbe20905b",
+      "records": 36,
       "status": "ok",
       "url": "https://www.ataezsignup.com/tournaments/all/"
     },
@@ -17385,15 +17385,15 @@
     "kukkiwon_2027": {
       "cadence_days": 7,
       "etag": "",
-      "last_checked": "2026-12-10T03:20:58Z",
+      "last_checked": "2026-12-17T17:57:45Z",
       "last_http_status": 200,
       "last_modified": "",
       "last_semantic_change": "2026-11-02T03:35:05Z",
-      "last_success": "2026-12-10T03:20:58Z",
+      "last_success": "2026-12-17T17:57:45Z",
       "message": "Page changed, event data identical",
       "mode": "events",
       "name": "Kukkiwon - 2027 Hanmadang announcement",
-      "page_sha256": "8823713f446dbf5e6b2413473bd62478a490b564bf1d0f2c7270778eedefc32f",
+      "page_sha256": "b2c13c068edcf9dcce3b8684018001da8d9331ceb3db3246745dedcfce93a0e1",
       "records": 1,
       "status": "ok",
       "url": "https://www.kukkiwon.or.kr/eng/board/read?boardManagementNo=49&boardNo=4050&menuLevel=2&menuNo=91&page=1&searchCategory=&searchType=&searchWord="
@@ -17490,5 +17490,5 @@
       "url": "https://worldscusa.com/"
     }
   },
-  "updated_at": "2026-12-16T21:14:36Z"
+  "updated_at": "2026-12-17T17:57:52Z"
 }

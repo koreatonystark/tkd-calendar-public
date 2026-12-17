@@ -1189,11 +1189,39 @@
       "status": "pending",
       "title": "Bay Area Open Taekwondo Championship",
       "year": 2027
+    },
+    {
+      "affiliation_claim": "ATA event listing; ATA internal A Regional",
+      "discovered_by": [
+        "ata_signup_discovery"
+      ],
+      "id": "candidate_587cb261456b1a5e35",
+      "location": "Raleigh, NC",
+      "source_url": "https://www.ataezsignup.com/tournaments/all/",
+      "start_date": "2027-04-23",
+      "state": "NC",
+      "status": "pending",
+      "title": "Carolina Classic - A Regional",
+      "year": 2027
+    },
+    {
+      "affiliation_claim": "Listed in AAU official 2026-2027 licensed directory; AAU Region 12; reported April 24 (year to confirm)",
+      "discovered_by": [
+        "aau_licensed_directory"
+      ],
+      "id": "candidate_d1f1924db4b4e08bab",
+      "location": "",
+      "source_url": "https://aausports.org/taekwondo/2024-25-season-licensed-events",
+      "start_date": "",
+      "state": "",
+      "status": "pending",
+      "title": "2027 AAU DISTRICT CHAMPIONSHIP - PACIFIC SOUTH",
+      "year": 2027
     }
   ],
   "counts": {
-    "pending": 85,
-    "total": 85
+    "pending": 87,
+    "total": 87
   },
   "notice": "DISCOVERY ONLY: not verified, graded or included in ICS.",
   "schema_version": 1
