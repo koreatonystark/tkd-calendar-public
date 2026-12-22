@@ -1217,11 +1217,25 @@
       "status": "pending",
       "title": "2027 AAU DISTRICT CHAMPIONSHIP - PACIFIC SOUTH",
       "year": 2027
+    },
+    {
+      "affiliation_claim": "ATA event listing; ATA internal AA Nationals",
+      "discovered_by": [
+        "ata_signup_discovery"
+      ],
+      "id": "candidate_486c1310132ed73bac",
+      "location": "Fort Worth, TX",
+      "source_url": "https://www.ataezsignup.com/tournaments/all/",
+      "start_date": "2027-03-19",
+      "state": "TX",
+      "status": "pending",
+      "title": "2027 Spring Nationals - Regular Registration - AA Nationals",
+      "year": 2027
     }
   ],
   "counts": {
-    "pending": 87,
-    "total": 87
+    "pending": 88,
+    "total": 88
   },
   "notice": "DISCOVERY ONLY: not verified, graded or included in ICS.",
   "schema_version": 1
