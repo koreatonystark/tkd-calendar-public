@@ -17234,15 +17234,15 @@
     "aau_future": {
       "cadence_days": 1,
       "etag": "",
-      "last_checked": "2026-12-25T18:50:42Z",
+      "last_checked": "2026-12-27T18:08:06Z",
       "last_http_status": 200,
       "last_modified": "",
       "last_semantic_change": "2026-11-02T03:35:05Z",
-      "last_success": "2026-12-25T18:50:42Z",
+      "last_success": "2026-12-27T18:08:06Z",
       "message": "Page changed, event data identical",
       "mode": "events",
       "name": "AAU Taekwondo - future national events",
-      "page_sha256": "bcb5ccba89614396524eb696e26164360f6408316e6c82eb53b441f3d4cad336",
+      "page_sha256": "b5adbce4f784149625be4effe3ce9c73d62bff21bda5925c344dbc1881d6bd49",
       "records": 8,
       "status": "ok",
       "url": "https://aausports.org/taekwondo/future-dates/"
@@ -17324,7 +17324,7 @@
     },
     "cma_events": {
       "cadence_days": 1,
-      "last_checked": "2026-12-25T18:50:42Z",
+      "last_checked": "2026-12-27T18:08:06Z",
       "last_http_status": 200,
       "message": "No parsed event; previous records preserved.",
       "mode": "events",
@@ -17335,7 +17335,7 @@
     },
     "cma_grafton": {
       "cadence_days": 1,
-      "last_checked": "2026-12-25T18:50:42Z",
+      "last_checked": "2026-12-27T18:08:06Z",
       "last_http_status": 200,
       "message": "No parsed event; previous records preserved.",
       "mode": "events",
@@ -17428,11 +17428,11 @@
     "tourneyreg_discovery": {
       "cadence_days": 1,
       "etag": "",
-      "last_checked": "2026-12-25T18:50:42Z",
+      "last_checked": "2026-12-27T18:08:06Z",
       "last_http_status": 200,
       "last_modified": "",
       "last_semantic_change": "2026-12-15T10:10:18Z",
-      "last_success": "2026-12-25T18:50:42Z",
+      "last_success": "2026-12-27T18:08:06Z",
       "message": "Content hash unchanged; parser skipped.",
       "mode": "discovery",
       "name": "TourneyReg - nationwide competition registration index",
@@ -17443,32 +17443,32 @@
     },
     "usatkd_calendar": {
       "cadence_days": 1,
-      "etag": "W/\"5f4ae-TMETkFpfeHEj41M9C1+NJlQXAqY\"",
-      "last_checked": "2026-12-25T18:50:42Z",
+      "etag": "W/\"5f4ae-SRxZbAPu4FGpide2RnDKk9NXOMc\"",
+      "last_checked": "2026-12-27T18:08:06Z",
       "last_http_status": 200,
       "last_modified": "",
       "last_semantic_change": "2026-12-18T17:45:40Z",
-      "last_success": "2026-12-25T18:50:42Z",
+      "last_success": "2026-12-27T18:08:06Z",
       "message": "Page changed, event data identical",
       "mode": "events",
       "name": "USA Taekwondo - event and training calendar",
-      "page_sha256": "12653a10eab0735a2e4412495a63bf97e23c3c187b553c66eb522f2dc0ebd6d4",
+      "page_sha256": "44a44a2b187086bb76f48a37ec2e8307ab7ecd92ebaea9705fb1cca241153cb0",
       "records": 15,
       "status": "ok",
       "url": "https://www.usatkd.org/calendar"
     },
     "usatkd_season": {
       "cadence_days": 1,
-      "etag": "W/\"4df82-dghYLfYHevFD0NLncsmRaqxj918\"",
-      "last_checked": "2026-12-25T18:50:42Z",
+      "etag": "W/\"4df82-PxOYWOCsYei87MWw34elN/6RAkw\"",
+      "last_checked": "2026-12-27T18:08:06Z",
       "last_http_status": 200,
       "last_modified": "",
       "last_semantic_change": "2026-11-02T03:35:05Z",
-      "last_success": "2026-12-25T18:50:42Z",
+      "last_success": "2026-12-27T18:08:06Z",
       "message": "Page changed, event data identical",
       "mode": "events",
       "name": "USA Taekwondo - season overview",
-      "page_sha256": "d6188d0b57aa4c6c5b198456f98b2bdd04fe73f8464f81c0ce64c930eb230e49",
+      "page_sha256": "5fc3ef8513c371c0cf3d922008d99e8f2fd333112a93a74cd6d390b6ce448fd5",
       "records": 6,
       "status": "ok",
       "url": "https://www.usatkd.org/2027-usa-taekwondo-competition-season"
@@ -17490,5 +17490,5 @@
       "url": "https://worldscusa.com/"
     }
   },
-  "updated_at": "2026-12-26T17:44:54Z"
+  "updated_at": "2026-12-27T18:08:10Z"
 }
