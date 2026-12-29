@@ -47,17 +47,17 @@
     "candidates_updated": 0,
     "errors": 0,
     "metadata": {
-      "changed": 0,
-      "checked": 0,
+      "changed": 18,
+      "checked": 19,
       "failed": 0,
-      "pending_review": 44,
-      "skipped": 32,
-      "unchanged": 0
+      "pending_review": 62,
+      "skipped": 13,
+      "unchanged": 1
     },
     "new_events": 0,
-    "not_modified": 4,
+    "not_modified": 0,
     "parsed": 0,
-    "skipped": 2,
+    "skipped": 18,
     "updated_events": 0
   },
   "sources": {
@@ -320,5 +320,5 @@
       "url": "https://worldscusa.com/"
     }
   },
-  "updated_at": "2026-12-28T22:44:06Z"
+  "updated_at": "2026-12-29T20:10:17Z"
 }
