@@ -1231,11 +1231,53 @@
       "status": "pending",
       "title": "2027 Spring Nationals - Regular Registration - AA Nationals",
       "year": 2027
+    },
+    {
+      "affiliation_claim": "AAU",
+      "discovered_by": [
+        "tourneyreg_discovery"
+      ],
+      "id": "candidate_f91c9e991ede5f1798",
+      "location": "",
+      "source_url": "https://www.tourneyreg.net/",
+      "start_date": "2027-03-27",
+      "state": "",
+      "status": "pending",
+      "title": "2027 Ozark AAU Qualifier",
+      "year": 2027
+    },
+    {
+      "affiliation_claim": "ATA event listing; ATA internal B Regional",
+      "discovered_by": [
+        "ata_signup_discovery"
+      ],
+      "id": "candidate_e804ee4ced57d163d0",
+      "location": "",
+      "source_url": "https://www.ataezsignup.com/tournaments/all/",
+      "start_date": "2027-02-20",
+      "state": "",
+      "status": "pending",
+      "title": "Dream Aspire Achieve - B Regional",
+      "year": 2027
+    },
+    {
+      "affiliation_claim": "ATA event listing; ATA internal A Regional",
+      "discovered_by": [
+        "ata_signup_discovery"
+      ],
+      "id": "candidate_c75fbfe11d90903b82",
+      "location": "Kansas City, KS",
+      "source_url": "https://www.ataezsignup.com/tournaments/all/",
+      "start_date": "2027-03-05",
+      "state": "KS",
+      "status": "pending",
+      "title": "KC Pride Championship IV - A Regional",
+      "year": 2027
     }
   ],
   "counts": {
-    "pending": 88,
-    "total": 88
+    "pending": 91,
+    "total": 91
   },
   "notice": "DISCOVERY ONLY: not verified, graded or included in ICS.",
   "schema_version": 1
