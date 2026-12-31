@@ -43,21 +43,21 @@
     "total": 91
   },
   "run": {
-    "candidates_found": 3,
+    "candidates_found": 0,
     "candidates_updated": 0,
     "errors": 0,
     "metadata": {
-      "changed": 0,
-      "checked": 0,
+      "changed": 3,
+      "checked": 4,
       "failed": 0,
-      "pending_review": 62,
-      "skipped": 32,
-      "unchanged": 0
+      "pending_review": 64,
+      "skipped": 28,
+      "unchanged": 1
     },
     "new_events": 0,
     "not_modified": 0,
-    "parsed": 2,
-    "skipped": 10,
+    "parsed": 0,
+    "skipped": 17,
     "updated_events": 0
   },
   "sources": {
@@ -215,15 +215,15 @@
     "kukkiwon_2027": {
       "cadence_days": 7,
       "etag": "",
-      "last_checked": "2026-12-24T18:57:28Z",
+      "last_checked": "2026-12-31T19:59:13Z",
       "last_http_status": 200,
       "last_modified": "",
       "last_semantic_change": "2026-11-02T03:35:05Z",
-      "last_success": "2026-12-24T18:57:28Z",
+      "last_success": "2026-12-31T19:59:13Z",
       "message": "Page changed, event data identical",
       "mode": "events",
       "name": "Kukkiwon - 2027 Hanmadang announcement",
-      "page_sha256": "05c9879741dfa97592957cc98395b0634c5dd01292a196d589842186627e32e0",
+      "page_sha256": "05186a61487547340fb15352bb50fdb4c6064269595bdad77cadf61d41740f5b",
       "records": 1,
       "status": "ok",
       "url": "https://www.kukkiwon.or.kr/eng/board/read?boardManagementNo=49&boardNo=4050&menuLevel=2&menuNo=91&page=1&searchCategory=&searchType=&searchWord="
@@ -320,5 +320,5 @@
       "url": "https://worldscusa.com/"
     }
   },
-  "updated_at": "2026-12-30T23:49:38Z"
+  "updated_at": "2026-12-31T19:59:19Z"
 }
