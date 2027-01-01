@@ -423,4 +423,367 @@ URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_cc1261a
  b565bfde85d.html
 X-TKD-DETAIL-PATH:events/evt_cc1261ab565bfde85d.html
 END:VEVENT
+BEGIN:VEVENT
+UID:evt_674f25de85da0c4b1e@tkd-calendar.local
+DTSTAMP:20270101T200508Z
+LAST-MODIFIED:20270101T200508Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20280407
+DTEND;VALUE=DATE:20280408
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-TKD-DATE-PRECISION:ANNUAL_SERIES_ONE_YEAR
+X-TKD-FORECAST-CONFIDENCE:LOW
+X-TKD-NOT-A-REAL-DATE:TRUE
+X-TKD-EDITORIAL-GRADE:A
+SUMMARY:[TKD A] 2028 California State Taekwondo Championship
+X-TKD-CALENDAR-BUCKET:A
+DESCRIPTION:⚠ 예상 날짜 — 공식 발표 아님 (신뢰도: 낮음) 
+ · 근거부족: 1개 연도\n근거: 2026 개최 시작일 / 공식 발
+ 표 시 자동 수정됨\nStatus: [Projected] planning estimate — date/e
+ dition not confirmed\nTKD Hub importance: A (editorial\, not federation gr
+ ade)\nOrganizer: USATKD\nIdentity/entry: USATKD 회원 등록\; 벨트 옐
+ 로 이상\, 성인 SafeSport\nForecast basis: 1 prior edition(s)\; confid
+ ence low\nFULL DETAILS / ENTRY / EVIDENCE: https://koreatonystark.github.i
+ o/tkd-calendar-public/events/evt_674f25de85da0c4b1e.html\nConfirm official
+  entry rules before booking travel.
+URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_674f25d
+ e85da0c4b1e.html
+X-TKD-DETAIL-PATH:events/evt_674f25de85da0c4b1e.html
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_a505935312105947ee@tkd-calendar.local
+DTSTAMP:20270101T200508Z
+LAST-MODIFIED:20270101T200508Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20280326
+DTEND;VALUE=DATE:20280327
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-TKD-DATE-PRECISION:ANNUAL_SERIES_ONE_YEAR
+X-TKD-FORECAST-CONFIDENCE:LOW
+X-TKD-NOT-A-REAL-DATE:TRUE
+X-TKD-EDITORIAL-GRADE:A
+SUMMARY:[TKD A] 2028 Georgia State Taekwondo Championship
+X-TKD-CALENDAR-BUCKET:A
+DESCRIPTION:⚠ 예상 날짜 — 공식 발표 아님 (신뢰도: 낮음) 
+ · 근거부족: 1개 연도\n근거: 2026 개최 시작일 / 공식 발
+ 표 시 자동 수정됨\nStatus: [Projected] planning estimate — date/e
+ dition not confirmed\nTKD Hub importance: A (editorial\, not federation gr
+ ade)\nOrganizer: USATKD\nIdentity/entry: USATKD 회원 등록\; 벨트 옐
+ 로 이상\, 성인 SafeSport\nForecast basis: 1 prior edition(s)\; confid
+ ence low\nFULL DETAILS / ENTRY / EVIDENCE: https://koreatonystark.github.i
+ o/tkd-calendar-public/events/evt_a505935312105947ee.html\nConfirm official
+  entry rules before booking travel.
+URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_a505935
+ 312105947ee.html
+X-TKD-DETAIL-PATH:events/evt_a505935312105947ee.html
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_3f50f813f8b2e550f5@tkd-calendar.local
+DTSTAMP:20270101T200508Z
+LAST-MODIFIED:20270101T200508Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20281112
+DTEND;VALUE=DATE:20281113
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-TKD-DATE-PRECISION:ANNUAL_SERIES_ONE_YEAR
+X-TKD-FORECAST-CONFIDENCE:LOW
+X-TKD-NOT-A-REAL-DATE:TRUE
+X-TKD-EDITORIAL-GRADE:A
+SUMMARY:[TKD A] 2028 Lion's Cup
+X-TKD-CALENDAR-BUCKET:A
+DESCRIPTION:⚠ 예상 날짜 — 공식 발표 아님 (신뢰도: 낮음) 
+ · 근거부족: 1개 연도\n근거: 2026 개최 시작일 / 공식 발
+ 표 시 자동 수정됨\nStatus: [Projected] planning estimate — date/e
+ dition not confirmed\nTKD Hub importance: A (editorial\, not federation gr
+ ade)\nOrganizer: USATKD\nIdentity/entry: USATKD 회원 등록\; 벨트 옐
+ 로 이상\, 성인 SafeSport\nForecast basis: 1 prior edition(s)\; confid
+ ence low\nFULL DETAILS / ENTRY / EVIDENCE: https://koreatonystark.github.i
+ o/tkd-calendar-public/events/evt_3f50f813f8b2e550f5.html\nConfirm official
+  entry rules before booking travel.
+URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_3f50f81
+ 3f8b2e550f5.html
+X-TKD-DETAIL-PATH:events/evt_3f50f813f8b2e550f5.html
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_a25697b8a0356241e8@tkd-calendar.local
+DTSTAMP:20270101T200508Z
+LAST-MODIFIED:20270101T200508Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20280212
+DTEND;VALUE=DATE:20280213
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-TKD-DATE-PRECISION:ANNUAL_SERIES_ONE_YEAR
+X-TKD-FORECAST-CONFIDENCE:LOW
+X-TKD-NOT-A-REAL-DATE:TRUE
+X-TKD-EDITORIAL-GRADE:A
+SUMMARY:[TKD A] 2028 Metro Open International
+X-TKD-CALENDAR-BUCKET:A
+DESCRIPTION:⚠ 예상 날짜 — 공식 발표 아님 (신뢰도: 낮음) 
+ · 근거부족: 1개 연도\n근거: 2026 개최 시작일 / 공식 발
+ 표 시 자동 수정됨\nStatus: [Projected] planning estimate — date/e
+ dition not confirmed\nTKD Hub importance: A (editorial\, not federation gr
+ ade)\nOrganizer: USATKD\nIdentity/entry: USATKD 회원 등록\; 벨트 옐
+ 로 이상\, 성인 SafeSport\nForecast basis: 1 prior edition(s)\; confid
+ ence low\nFULL DETAILS / ENTRY / EVIDENCE: https://koreatonystark.github.i
+ o/tkd-calendar-public/events/evt_a25697b8a0356241e8.html\nConfirm official
+  entry rules before booking travel.
+URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_a25697b
+ 8a0356241e8.html
+X-TKD-DETAIL-PATH:events/evt_a25697b8a0356241e8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_44579fadddeb790f3f@tkd-calendar.local
+DTSTAMP:20270101T200508Z
+LAST-MODIFIED:20270101T200508Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20280421
+DTEND;VALUE=DATE:20280422
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-TKD-DATE-PRECISION:ANNUAL_SERIES_ONE_YEAR
+X-TKD-FORECAST-CONFIDENCE:LOW
+X-TKD-NOT-A-REAL-DATE:TRUE
+X-TKD-EDITORIAL-GRADE:A
+SUMMARY:[TKD A] 2028 NCTA National Collegiate and High School Championships
+X-TKD-CALENDAR-BUCKET:A
+DESCRIPTION:⚠ 예상 날짜 — 공식 발표 아님 (신뢰도: 낮음) 
+ · 근거부족: 1개 연도\n근거: 2026 개최 시작일 / 공식 발
+ 표 시 자동 수정됨\nStatus: [Projected] planning estimate — date/e
+ dition not confirmed\nTKD Hub importance: A (editorial\, not federation gr
+ ade)\nOrganizer: USATKD\nIdentity/entry: USATKD 회원 등록\; 벨트 옐
+ 로 이상\, 성인 SafeSport\nForecast basis: 1 prior edition(s)\; confid
+ ence low\nFULL DETAILS / ENTRY / EVIDENCE: https://koreatonystark.github.i
+ o/tkd-calendar-public/events/evt_44579fadddeb790f3f.html\nConfirm official
+  entry rules before booking travel.
+URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_44579fa
+ dddeb790f3f.html
+X-TKD-DETAIL-PATH:events/evt_44579fadddeb790f3f.html
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_b61da5018b25f4ff34@tkd-calendar.local
+DTSTAMP:20270101T200508Z
+LAST-MODIFIED:20270101T200508Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20280422
+DTEND;VALUE=DATE:20280423
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-TKD-DATE-PRECISION:ANNUAL_SERIES_ONE_YEAR
+X-TKD-FORECAST-CONFIDENCE:LOW
+X-TKD-NOT-A-REAL-DATE:TRUE
+X-TKD-EDITORIAL-GRADE:A
+SUMMARY:[TKD A] 2028 Texas State Taekwondo Championship
+X-TKD-CALENDAR-BUCKET:A
+DESCRIPTION:⚠ 예상 날짜 — 공식 발표 아님 (신뢰도: 낮음) 
+ · 근거부족: 1개 연도\n근거: 2026 개최 시작일 / 공식 발
+ 표 시 자동 수정됨\nStatus: [Projected] planning estimate — date/e
+ dition not confirmed\nTKD Hub importance: A (editorial\, not federation gr
+ ade)\nOrganizer: USATKD\nIdentity/entry: USATKD 회원 등록\; 벨트 옐
+ 로 이상\, 성인 SafeSport\nForecast basis: 1 prior edition(s)\; confid
+ ence low\nFULL DETAILS / ENTRY / EVIDENCE: https://koreatonystark.github.i
+ o/tkd-calendar-public/events/evt_b61da5018b25f4ff34.html\nConfirm official
+  entry rules before booking travel.
+URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_b61da50
+ 18b25f4ff34.html
+X-TKD-DETAIL-PATH:events/evt_b61da5018b25f4ff34.html
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_14bbef0f5c032ef33c@tkd-calendar.local
+DTSTAMP:20270101T200508Z
+LAST-MODIFIED:20270101T200508Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20280701
+DTEND;VALUE=DATE:20280702
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-TKD-DATE-PRECISION:EARLIEST_START_3Y_WEEKDAY_SAFE
+X-TKD-FORECAST-CONFIDENCE:MEDIUM
+X-TKD-NOT-A-REAL-DATE:TRUE
+X-TKD-EDITORIAL-GRADE:S
+SUMMARY:[TKD S] 2028 U.S. NATIONAL TAEKWONDO CHAMPIONSHIPS
+X-TKD-CALENDAR-BUCKET:S
+DESCRIPTION:⚠ 예상 날짜 — 공식 발표 아님 (신뢰도: 보통)\
+ n근거: 2025·2026 개최 시작일 / 공식 발표 시 자동 수정됨\
+ nStatus: [Projected] planning estimate — date/edition not confirmed\nTKD
+  Hub importance: S (editorial\, not federation grade)\nOrganizer: USATKD\n
+ Identity/entry: World Class: 미국 시민권 증빙 필수\nForecast basi
+ s: 2 prior edition(s)\; confidence medium\nFULL DETAILS / ENTRY / EVIDENCE
+ : https://koreatonystark.github.io/tkd-calendar-public/events/evt_14bbef0f
+ 5c032ef33c.html\nConfirm official entry rules before booking travel.
+URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_14bbef0
+ f5c032ef33c.html
+X-TKD-DETAIL-PATH:events/evt_14bbef0f5c032ef33c.html
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_0dd2dd0a0041f32d0d@tkd-calendar.local
+DTSTAMP:20270101T200508Z
+LAST-MODIFIED:20270101T200508Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20280130
+DTEND;VALUE=DATE:20280131
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-TKD-DATE-PRECISION:ANNUAL_SERIES_ONE_YEAR
+X-TKD-FORECAST-CONFIDENCE:LOW
+X-TKD-NOT-A-REAL-DATE:TRUE
+X-TKD-EDITORIAL-GRADE:S
+SUMMARY:[TKD S] 2028 U.S. National Taekwondo Team Trials
+X-TKD-CALENDAR-BUCKET:S
+DESCRIPTION:⚠ 예상 날짜 — 공식 발표 아님 (신뢰도: 낮음) 
+ · 근거부족: 1개 연도\n근거: 2026 개최 시작일 / 공식 발
+ 표 시 자동 수정됨\nStatus: [Projected] planning estimate — date/e
+ dition not confirmed\nTKD Hub importance: S (editorial\, not federation gr
+ ade)\nOrganizer: USATKD\nIdentity/entry: 미국 대표 선발 경로·국
+ 적·선발 자격 확인\nForecast basis: 1 prior edition(s)\; confidence
+  low\nFULL DETAILS / ENTRY / EVIDENCE: https://koreatonystark.github.io/tk
+ d-calendar-public/events/evt_0dd2dd0a0041f32d0d.html\nConfirm official ent
+ ry rules before booking travel.
+URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_0dd2dd0
+ a0041f32d0d.html
+X-TKD-DETAIL-PATH:events/evt_0dd2dd0a0041f32d0d.html
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_b8c5e4bd1f07c9f0f1@tkd-calendar.local
+DTSTAMP:20270101T200508Z
+LAST-MODIFIED:20270101T200508Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20280519
+DTEND;VALUE=DATE:20280520
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-TKD-DATE-PRECISION:EARLIEST_START_3Y_WEEKDAY_SAFE
+X-TKD-FORECAST-CONFIDENCE:MEDIUM
+X-TKD-NOT-A-REAL-DATE:TRUE
+X-TKD-EDITORIAL-GRADE:A
+SUMMARY:[TKD A] 2028 U.S. TAEKWONDO AMERICAN OPEN - EAST
+X-TKD-CALENDAR-BUCKET:A
+DESCRIPTION:⚠ 예상 날짜 — 공식 발표 아님 (신뢰도: 보통)\
+ n근거: 2025·2026 개최 시작일 / 공식 발표 시 자동 수정됨\
+ nStatus: [Projected] planning estimate — date/edition not confirmed\nTKD
+  Hub importance: A (editorial\, not federation grade)\nOrganizer: USATKD\n
+ Identity/entry: USATKD 회원 등록\; 벨트 옐로 이상\, 성인 SafeS
+ port\nForecast basis: 2 prior edition(s)\; confidence medium\nFULL DETAILS
+  / ENTRY / EVIDENCE: https://koreatonystark.github.io/tkd-calendar-public/
+ events/evt_b8c5e4bd1f07c9f0f1.html\nConfirm official entry rules before bo
+ oking travel.
+URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_b8c5e4b
+ d1f07c9f0f1.html
+X-TKD-DETAIL-PATH:events/evt_b8c5e4bd1f07c9f0f1.html
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_5b7023a483d6160a40@tkd-calendar.local
+DTSTAMP:20270101T200508Z
+LAST-MODIFIED:20270101T200508Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20280609
+DTEND;VALUE=DATE:20280610
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-TKD-DATE-PRECISION:ANNUAL_SERIES_ONE_YEAR
+X-TKD-FORECAST-CONFIDENCE:LOW
+X-TKD-NOT-A-REAL-DATE:TRUE
+X-TKD-EDITORIAL-GRADE:A
+SUMMARY:[TKD A] 2028 U.S. TAEKWONDO AMERICAN OPEN - WEST
+X-TKD-CALENDAR-BUCKET:A
+DESCRIPTION:⚠ 예상 날짜 — 공식 발표 아님 (신뢰도: 낮음) 
+ · 근거부족: 1개 연도\n근거: 2026 개최 시작일 / 공식 발
+ 표 시 자동 수정됨\nStatus: [Projected] planning estimate — date/e
+ dition not confirmed\nTKD Hub importance: A (editorial\, not federation gr
+ ade)\nOrganizer: USATKD\nIdentity/entry: USATKD 회원 등록\; 벨트 옐
+ 로 이상\, 성인 SafeSport\nForecast basis: 1 prior edition(s)\; confid
+ ence low\nFULL DETAILS / ENTRY / EVIDENCE: https://koreatonystark.github.i
+ o/tkd-calendar-public/events/evt_5b7023a483d6160a40.html\nConfirm official
+  entry rules before booking travel.
+URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_5b7023a
+ 483d6160a40.html
+X-TKD-DETAIL-PATH:events/evt_5b7023a483d6160a40.html
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_b2c9bcfac5390133a8@tkd-calendar.local
+DTSTAMP:20270101T200508Z
+LAST-MODIFIED:20270101T200508Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20280908
+DTEND;VALUE=DATE:20280909
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-TKD-DATE-PRECISION:EARLIEST_START_3Y_WEEKDAY_SAFE
+X-TKD-FORECAST-CONFIDENCE:MEDIUM
+X-TKD-NOT-A-REAL-DATE:TRUE
+X-TKD-EDITORIAL-GRADE:A
+SUMMARY:[TKD A] 2028 U.S. TAEKWONDO SEASON FINAL
+X-TKD-CALENDAR-BUCKET:A
+DESCRIPTION:⚠ 예상 날짜 — 공식 발표 아님 (신뢰도: 보통)\
+ n근거: 2025·2026 개최 시작일 / 공식 발표 시 자동 수정됨\
+ nStatus: [Projected] planning estimate — date/edition not confirmed\nTKD
+  Hub importance: A (editorial\, not federation grade)\nOrganizer: USATKD\n
+ Identity/entry: USATKD 회원 등록\; 벨트 옐로 이상\, 성인 SafeS
+ port\nForecast basis: 2 prior edition(s)\; confidence medium\nFULL DETAILS
+  / ENTRY / EVIDENCE: https://koreatonystark.github.io/tkd-calendar-public/
+ events/evt_b2c9bcfac5390133a8.html\nConfirm official entry rules before bo
+ oking travel.
+URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_b2c9bcf
+ ac5390133a8.html
+X-TKD-DETAIL-PATH:events/evt_b2c9bcfac5390133a8.html
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_952376f440e5142043@tkd-calendar.local
+DTSTAMP:20270101T200508Z
+LAST-MODIFIED:20270101T200508Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20280326
+DTEND;VALUE=DATE:20280327
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-TKD-DATE-PRECISION:EARLIEST_START_3Y_WEEKDAY_SAFE
+X-TKD-FORECAST-CONFIDENCE:MEDIUM
+X-TKD-NOT-A-REAL-DATE:TRUE
+X-TKD-EDITORIAL-GRADE:A
+SUMMARY:[TKD A] 2028 USATKD New York State Championship
+X-TKD-CALENDAR-BUCKET:A
+DESCRIPTION:⚠ 예상 날짜 — 공식 발표 아님 (신뢰도: 보통)\
+ n근거: 2025·2026 개최 시작일 / 공식 발표 시 자동 수정됨\
+ nStatus: [Projected] planning estimate — date/edition not confirmed\nTKD
+  Hub importance: A (editorial\, not federation grade)\nOrganizer: USATKD\n
+ Identity/entry: USATKD 회원 등록\; 벨트 옐로 이상\, 성인 SafeS
+ port\nForecast basis: 2 prior edition(s)\; confidence medium\nFULL DETAILS
+  / ENTRY / EVIDENCE: https://koreatonystark.github.io/tkd-calendar-public/
+ events/evt_952376f440e5142043.html\nConfirm official entry rules before bo
+ oking travel.
+URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_952376f
+ 440e5142043.html
+X-TKD-DETAIL-PATH:events/evt_952376f440e5142043.html
+END:VEVENT
+BEGIN:VEVENT
+UID:evt_a92f3bae7d2ed2f957@tkd-calendar.local
+DTSTAMP:20270101T200508Z
+LAST-MODIFIED:20270101T200508Z
+SEQUENCE:1
+DTSTART;VALUE=DATE:20280318
+DTEND;VALUE=DATE:20280319
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+X-TKD-DATE-PRECISION:ANNUAL_SERIES_ONE_YEAR
+X-TKD-FORECAST-CONFIDENCE:LOW
+X-TKD-NOT-A-REAL-DATE:TRUE
+X-TKD-EDITORIAL-GRADE:A
+SUMMARY:[TKD A] 2028 Virginia State Taekwondo Championship
+X-TKD-CALENDAR-BUCKET:A
+DESCRIPTION:⚠ 예상 날짜 — 공식 발표 아님 (신뢰도: 낮음) 
+ · 근거부족: 1개 연도\n근거: 2026 개최 시작일 / 공식 발
+ 표 시 자동 수정됨\nStatus: [Projected] planning estimate — date/e
+ dition not confirmed\nTKD Hub importance: A (editorial\, not federation gr
+ ade)\nOrganizer: USATKD\nIdentity/entry: USATKD 회원 등록\; 벨트 옐
+ 로 이상\, 성인 SafeSport\nForecast basis: 1 prior edition(s)\; confid
+ ence low\nFULL DETAILS / ENTRY / EVIDENCE: https://koreatonystark.github.i
+ o/tkd-calendar-public/events/evt_a92f3bae7d2ed2f957.html\nConfirm official
+  entry rules before booking travel.
+URL:https://koreatonystark.github.io/tkd-calendar-public/events/evt_a92f3ba
+ e7d2ed2f957.html
+X-TKD-DETAIL-PATH:events/evt_a92f3bae7d2ed2f957.html
+END:VEVENT
 END:VCALENDAR

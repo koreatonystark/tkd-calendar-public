@@ -1,8 +1,8 @@
 {
-  "awaiting_event_year_verification": 71,
-  "s_a_events": 71,
+  "awaiting_event_year_verification": 93,
+  "s_a_events": 93,
   "source_rules": 10,
-  "with_verified_reference": 66,
+  "with_verified_reference": 87,
   "without_verified_reference": [
     {
       "id": "evt_dda11f6d04e8cda564",
@@ -28,6 +28,11 @@
       "id": "evt_cdb653c44946a41cf6",
       "title": "2027 World Taekwondo Under-21 Championships (Samokov)",
       "year": 2027
+    },
+    {
+      "id": "evt_38e770042e7bd86dae",
+      "title": "2028 CMA Nationals",
+      "year": 2028
     }
   ]
 }

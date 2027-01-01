@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "configured_automated_sources": 18,
   "confirmed_upcoming_by_state": {
     "AZ": 2,
@@ -32,43 +32,43 @@
   "initial_source_endpoints": 39,
   "integrity_errors": [],
   "missing_metadata_upcoming": {
-    "age_eligibility": 54,
-    "belt_eligibility": 54,
-    "national_championship_pathway": 57,
-    "national_team_pathway": 53,
-    "organizer": 23,
-    "prior_participants": 57,
-    "ranking_applies": 40,
-    "ranking_points": 59,
-    "registration_deadline": 48,
-    "rules_url": 39,
-    "sanctioning_body": 22,
-    "venue_address": 40
+    "age_eligibility": 76,
+    "belt_eligibility": 76,
+    "national_championship_pathway": 79,
+    "national_team_pathway": 75,
+    "organizer": 45,
+    "prior_participants": 79,
+    "ranking_applies": 62,
+    "ranking_points": 81,
+    "registration_deadline": 70,
+    "rules_url": 61,
+    "sanctioning_body": 44,
+    "venue_address": 62
   },
   "nationwide_all_events_confirmed": false,
   "online_scraping_verified_in_this_build": false,
   "sab_confirmed_upcoming": 32,
   "sab_past_archive": 86,
-  "sab_predicted_upcoming": 21,
-  "sab_total_including_history": 145,
+  "sab_predicted_upcoming": 43,
+  "sab_total_including_history": 167,
   "sab_unknown_day_upcoming": 6,
-  "sab_upcoming_including_tbd": 59,
+  "sab_upcoming_including_tbd": 81,
   "snapshot_checked_on": "2026-10-31",
-  "total_master_events": 155,
+  "total_master_events": 177,
   "upcoming_by_grade": {
-    "A": 23,
+    "A": 41,
     "B": 17,
-    "S": 19
+    "S": 23
   },
   "upcoming_by_org": {
-    "AAU": 13,
+    "AAU": 19,
     "ATA": 21,
-    "CMA": 1,
+    "CMA": 2,
     "ITF": 1,
     "KUKKIWON": 1,
     "NY Open": 1,
     "TA": 1,
-    "USATKD": 17,
+    "USATKD": 32,
     "WT": 3
   }
 }
