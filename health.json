@@ -44,20 +44,20 @@
   },
   "run": {
     "candidates_found": 0,
-    "candidates_updated": 1,
+    "candidates_updated": 0,
     "errors": 0,
     "metadata": {
-      "changed": 4,
-      "checked": 4,
-      "failed": 1,
+      "changed": 0,
+      "checked": 0,
+      "failed": 0,
       "pending_review": 68,
-      "skipped": 23,
-      "unchanged": 4
+      "skipped": 32,
+      "unchanged": 0
     },
     "new_events": 0,
-    "not_modified": 1,
-    "parsed": 1,
-    "skipped": 3,
+    "not_modified": 0,
+    "parsed": 0,
+    "skipped": 16,
     "updated_events": 0
   },
   "sources": {
@@ -80,15 +80,15 @@
     "aau_licensed_directory": {
       "cadence_days": 2,
       "etag": "",
-      "last_checked": "2026-12-30T23:49:32Z",
+      "last_checked": "2027-01-02T18:35:08Z",
       "last_http_status": 200,
       "last_modified": "",
       "last_semantic_change": "2026-12-17T17:57:45Z",
-      "last_success": "2026-12-30T23:49:32Z",
+      "last_success": "2027-01-02T18:35:08Z",
       "message": "Page changed, event data identical",
       "mode": "discovery",
       "name": "AAU official licensed competitions across Regions 1-15",
-      "page_sha256": "8cf5a87c783254dc423c7719ee7cf0a45da673a7be700c864fd35f78e7e2da21",
+      "page_sha256": "6519fbf6205c576967b6680c3aae3b64b3218dfa6d0d790089a85ce700eed34b",
       "records": 7,
       "status": "ok",
       "url": "https://aausports.org/taekwondo/2024-25-season-licensed-events"
@@ -123,15 +123,15 @@
     "ata_signup_discovery": {
       "cadence_days": 2,
       "etag": "",
-      "last_checked": "2026-12-30T23:49:32Z",
+      "last_checked": "2027-01-02T18:35:08Z",
       "last_http_status": 200,
       "last_modified": "",
       "last_semantic_change": "2026-12-30T23:49:32Z",
-      "last_success": "2026-12-30T23:49:32Z",
-      "message": "Parsed updated source",
+      "last_success": "2027-01-02T18:35:08Z",
+      "message": "Page changed, event data identical",
       "mode": "discovery",
       "name": "ATA EZ Signup - nationwide ATA regionals and nationals",
-      "page_sha256": "8a3a84f0fa89280798f970aaef56828cd4f458bf682a57069201c943a2fc3398",
+      "page_sha256": "61bdea7b02e71db4c3ea89783f91ffe6430ef052cf2c90b050c0b8bb2d9ed2f6",
       "records": 37,
       "status": "ok",
       "url": "https://www.ataezsignup.com/tournaments/all/"
@@ -320,5 +320,5 @@
       "url": "https://worldscusa.com/"
     }
   },
-  "updated_at": "2027-01-01T20:05:08Z"
+  "updated_at": "2027-01-02T18:35:10Z"
 }
